@@ -166,7 +166,7 @@ function App() {
             </h1>
             <p className="mt-6 max-w-md text-ink-dim">
               <span className="mono-label mb-3 block !normal-case !tracking-normal text-base">&gt; I am a <Typer words={['Data Analyst', 'Business Analyst', 'Power BI builder', 'SQL problem solver']} /></span>
-              I build SQL, Power BI and Python analysis for e-commerce, delivery and cybersecurity, and <b className="text-ink">explain it in terms the business can act on.</b>
+              I build SQL, Power BI and Python analysis for e-commerce, delivery and <b className="text-ink">explain it in terms the business can act on.</b>
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projects" className="btn-primary">View projects <ArrowRight className="h-4 w-4" /></a>
